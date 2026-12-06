@@ -38,6 +38,22 @@ export const SHOWCASE_STATUS_LABEL: Record<ShowcaseStatus, string> = {
 
 export const SHOWCASE: ShowcaseProject[] = [
   {
+    slug: "rally",
+    name: "rally",
+    tagline:
+      "Freeze a real pro rally at contact, pick where you'd hit it, then see what the pro did.",
+    url: "https://rallyplay.vercel.app/",
+    extraLinks: [
+      { label: "github", url: "https://github.com/nishilfaldu/rally" },
+    ],
+    media: {
+      kind: "image",
+      src: "/showcase/3-rally-hero.png",
+      alt: "rally homepage showing a frozen Federer and Nadal rally with the pro's target and the trap zone on the court.",
+      ratio: "16 / 10",
+    },
+  },
+  {
     slug: "glance",
     name: "Glance",
     tagline:
